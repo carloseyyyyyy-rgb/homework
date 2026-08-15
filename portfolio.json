@@ -1,0 +1,26 @@
+[
+    {
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "quantity": 0.05,
+        "buy_price": 59188.800585559686,
+        "current_price": 66291.46,
+        "asset_type": "Bitcoin"
+    },
+    {
+        "symbol": "ETH",
+        "name": "Ethereum",
+        "quantity": 0.8,
+        "buy_price": 3166.6619418253817,
+        "current_price": 3419.99,
+        "asset_type": "Altcoin"
+    },
+    {
+        "symbol": "SOL",
+        "name": "SOL",
+        "quantity": 2000.0,
+        "buy_price": 300.0,
+        "current_price": 324.0,
+        "asset_type": "Altcoin"
+    }
+]
